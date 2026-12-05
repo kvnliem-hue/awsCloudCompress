@@ -1,0 +1,22 @@
+# Secrets: never commit AWS or Google credentials
+.env
+.env.*
+*credentials*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output
+.aws-sam/
+
+# Videos and test data (too big for git, may be private)
+samples/
+*.mp4
+*.mov
+*.mkv
+*.avi
